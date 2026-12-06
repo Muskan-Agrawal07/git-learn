@@ -4,4 +4,7 @@ git add testing.py
 git commit -m "adding first file"
 git remote add origin https://github.com/Muskan-Agrawal07/git-learn.git
 git push origin main
-
+git branch
+git checkout -b/B <branch-name>
+git log --oneline
+git push origin test
