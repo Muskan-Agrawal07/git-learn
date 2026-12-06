@@ -2,3 +2,4 @@ git init
 git status
 git add testing.py
 git commit -m "adding first file"
+git remote add origin https://github.com/Muskan-Agrawal07/git-learn.git
